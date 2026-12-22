@@ -1,0 +1,42 @@
+
+/* AUTHENTIC HEXAGONAL WOODEN BOARD */
+
+.board-frame {
+  clip-path: polygon(
+    25% 0,
+    75% 0,
+    100% 50%,
+    75% 100%,
+    25% 100%,
+    0 50%
+  );
+
+  border: none;
+  border-radius: 0;
+  padding: 17px;
+
+  background:
+    repeating-linear-gradient(
+      8deg,
+      #8b5128 0px,
+      #d39a5e 5px,
+      #a96835 10px,
+      #e0ad72 15px
+    );
+
+  filter: drop-shadow(0 9px 8px #0004);
+}
+
+.board {
+  clip-path: polygon(
+    25% 0,
+    75% 0,
+    100% 50%,
+    75% 100%,
+    25% 100%,
+    0 50%
+  );
+
+  border: none;
+  border-radius: 0;
+}
