@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <title>Abalone - Wooden Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-header">
+    <div class="header-line"></div>
+    <h1>ABALONE</h1>
+    <div class="header-line"></div>
+  </header>
+
+  <main class="game-layout">
+
+    <!-- PLAYER ONE -->
+    <section class="player-card white-card">
+      <div class="player-heading">
+        <div class="marble-preview white-marble"></div>
+        <div>
+          <h2>PLAYER 1</h2>
+          <span>WHITE MARBLES</span>
+        </div>
+      </div>
+
+      <div class="score" id="white-score">0 / 6</div>
+      <p>Black marbles captured</p>
+    </section>
+
+    <!-- GAME BOARD -->
+    <section class="board-section">
+      <div class="board-frame">
+        <div class="board" id="board"></div>
+      </div>
+
+      <div class="mobile-captures">
+        <div class="mini-tray">
+          <strong>WHITE CAPTURES</strong>
+          <div id="white-mobile-tray" class="mini-slots"></div>
+        </div>
+        <div class="mini-tray">
+          <strong>BLACK CAPTURES</strong>
+          <div id="black-mobile-tray" class="mini-slots"></div>
+        </div>
+      </div>
+
+      <div class="turn-indicator" id="turn-indicator">
+        <span class="turn-marble white-marble"></span>
+        WHITE PLAYER'S TURN
+      </div>
+    </section>
+
+    <!-- PLAYER TWO -->
+    <section class="player-card black-card">
+      <div class="player-heading">
+        <div class="marble-preview black-marble"></div>
+        <div>
+          <h2>PLAYER 2</h2>
+          <span>BLACK MARBLES</span>
+        </div>
+      </div>
+
+      <div class="score" id="black-score">0 / 6</div>
+      <p>White marbles captured</p>
+    </section>
+
+    <!-- CAPTURE TRAYS -->
+    <section class="capture-area">
+      <div class="capture-tray white-tray">
+        <h3>WHITE PLAYER'S CAPTURES</h3>
+        <div id="white-tray" class="capture-slots"></div>
+      </div>
+
+      <div class="capture-tray black-tray">
+        <h3>BLACK PLAYER'S CAPTURES</h3>
+        <div id="black-tray" class="capture-slots"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CONTROLS -->
+  <section class="controls">
+    <h3>MOVE CONTROLS</h3>
+
+    <div class="direction-controls">
+      <button data-direction="4" aria-label="Up left">↖</button>
+      <button data-direction="5" aria-label="Up right">↗</button>
+      <button data-direction="3" aria-label="Left">←</button>
+      <button data-direction="0" aria-label="Right">→</button>
+      <button data-direction="2" aria-label="Down left">↙</button>
+      <button data-direction="1" aria-label="Down right">↘</button>
+    </div>
+
+    <p id="game-message">Select 1 to 3 connected marbles.</p>
+
+    <div class="action-buttons">
+      <button id="clear-selection">Clear selection</button>
+      <button id="new-game">New game</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>ABALONE WOODEN EDITION · TWO PLAYER GAME</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
